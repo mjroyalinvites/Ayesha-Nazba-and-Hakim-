@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4efe4"><title>With Love — Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f4efe4;--paper:#fbf8f0;--olive:#243b30;--olive2:#354c3e;--gold:#b99a57;--gold-light:#d8bf83;--ink:#28342d;--muted:#77786c;--rose:#c7a59a;--serif:'Cormorant Garamond',serif;--script:'Great Vibes',cursive;--sans:'DM Sans',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:300;overflow-x:hidden}button,a{font:inherit}button{cursor:pointer}#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at center,#3e5949 0%,#1b3025 72%);color:var(--cream);display:grid;place-items:center;padding:22px;transition:opacity 1s,visibility 1s}#intro.out{opacity:0;visibility:hidden}.intro-inner{text-align:center;max-width:450px}.intro-kicker{letter-spacing:.28em;font-size:10px;color:var(--gold-light);text-transform:uppercase}.intro-title{font:clamp(48px,12vw,82px)/.95 var(--serif);margin:22px 0 12px}.intro-sub{font:25px var(--script);color:var(--gold-light)}.envelope{width:min(78vw,320px);height:205px;margin:34px auto 27px;position:relative;filter:drop-shadow(0 25px 22px #0003);perspective:900px}.env-base{position:absolute;inset:0;background:#d9c89d;border-radius:3px}.env-fold{position:absolute;inset:0;background:#c6ae7b;clip-path:polygon(0 0,100% 0,50% 65%);transform-origin:top;transition:transform 1s;z-index:3}.env-front{position:absolute;inset:0;background:#dfd0a8;clip-path:polygon(0 100%,0 0,50% 65%,100% 0,100% 100%);z-index:4}.wax{position:absolute;z-index:5;left:50%;top:51%;transform:translate(-50%,-50%);height:56px;width:56px;border-radius:50%;display:grid;place-items:center;background:#7d3937;color:#ecd9a5;border:1px solid #d6b86c;font:24px var(--serif);box-shadow:0 3px 6px #0002}.intro-inner.open .env-fold{transform:rotateX(180deg)}.intro-inner.open .wax{opacity:0;transition:.3s}.open-btn{background:none;border:1px solid var(--gold-light);color:var(--cream);padding:14px 24px;letter-spacing:.18em;font-size:10px;text-transform:uppercase;transition:.3s}.open-btn:hover{background:var(--gold-light);color:var(--olive)}.intro-note{font-size:10px;letter-spacing:.12em;color:#c6c9bb;margin-top:23px}
+/* main invitation */
+main{opacity:0;transition:opacity 1.5s}main.visible{opacity:1}.section{padding:78px 22px;text-align:center}.wrap{max-width:720px;margin:auto}.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500}.script{font:42px var(--script);color:var(--gold)}.names{font:clamp(54px,14vw,95px)/.92 var(--serif);font-weight:400;letter-spacing:-.035em;margin:15px 0}.amp{font:46px var(--script);color:var(--gold);display:block;margin:9px}.hero{min-height:100vh;padding:70px 20px 40px;display:flex;align-items:center;justify-content:center;position:relative;background:linear-gradient(#243c30d9,#243c30d9),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85') center/cover;color:#f8f1e4}.hero:before,.hero:after{content:'';position:absolute;inset:18px;border:1px solid #c6a55c70;pointer-events:none}.hero:after{inset:24px;border-color:#c6a55c30}.hero .eyebrow{color:var(--gold-light)}.hero .script{color:#d7bb78}.hero-copy{position:relative;z-index:2}.hero-intro{max-width:320px;margin:25px auto 0;line-height:1.9;font-size:13px;color:#e4e2d5}.hero-date{letter-spacing:.17em;font-size:12px;margin-top:32px;color:#dfc989}.down{display:inline-block;margin-top:38px;color:#d9c187;text-decoration:none;letter-spacing:.18em;font-size:10px}.divider{display:flex;align-items:center;gap:15px;justify-content:center;color:var(--gold);margin:25px 0}.divider:before,.divider:after{content:'';height:1px;width:65px;background:linear-gradient(90deg,transparent,var(--gold))}.divider:after{transform:scaleX(-1)}.invite-section{background:var(--paper)}.invite-text{font:24px/1.45 var(--serif);max-width:480px;margin:25px auto}.portrait{height:380px;max-width:480px;margin:35px auto;background:url('https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1100&q=85') center/cover;position:relative;border-radius:180px 180px 5px 5px;box-shadow:0 14px 35px #273b2b15}.portrait:after{content:'♡';position:absolute;bottom:-17px;left:50%;transform:translateX(-50%);color:var(--gold);background:var(--paper);border:1px solid #d3bd89;width:36px;height:36px;border-radius:50%;display:grid;place-items:center}.date-section{background:var(--olive);color:var(--cream)}.date-section .eyebrow{color:var(--gold-light)}.date-section .script{color:var(--gold-light)}.date-big{font:clamp(42px,10vw,70px) var(--serif);margin:20px 0 10px;color:#f5e9d2}.date-sub{letter-spacing:.16em;font-size:11px;text-transform:uppercase;color:#d4c9ad}.countdown{display:flex;justify-content:center;gap:10px;margin:35px auto 0;max-width:440px}.time{border:1px solid #c4a96665;padding:16px 8px;flex:1;max-width:90px}.time b{font:30px var(--serif);display:block;color:var(--gold-light)}.time span{font-size:9px;letter-spacing:.13em;color:#c9cbbd}.story{background:var(--cream)}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:35px auto;max-width:570px}.story-img{height:250px;background-size:cover;background-position:center}.story-img.one{background-image:url('https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=800&q=80')}.story-img.two{background-image:url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80')}.story-caption{font:26px var(--script);color:var(--gold);margin:13px}.events{background:#eee8da}.event-card{max-width:480px;margin:18px auto;padding:25px 20px;border:1px solid #cbb883;background:#f8f4eb}.event-name{font:32px var(--serif);margin:10px}.event-detail{font-size:12px;line-height:1.9;color:var(--muted)}.event-icon{font-size:22px;color:var(--gold)}.location{background:var(--paper)}.venue-name{font:32px var(--serif);margin:15px}.venue-detail{line-height:1.8;font-size:13px;color:var(--muted);max-width:370px;margin:0 auto 25px}.outline-btn{display:inline-block;border:1px solid var(--gold);color:var(--olive);background:transparent;text-decoration:none;padding:13px 24px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;transition:.3s}.outline-btn:hover{background:var(--olive);color:var(--cream)}.rsvp{background:var(--olive);color:var(--cream)}.rsvp .eyebrow{color:var(--gold-light)}.rsvp .script{color:var(--gold-light)}.rsvp-copy{max-width:360px;margin:20px auto;line-height:1.8;font-size:13px;color:#d8d9cd}.rsvp-btn{display:inline-block;background:var(--gold-light);color:var(--olive);text-decoration:none;padding:14px 24px;font-size:10px;letter-spacing:.17em;text-transform:uppercase;margin-top:12px}.closing{padding:70px 20px;background:var(--cream)}.closing h2{font:60px var(--script);color:var(--gold);margin:12px}.closing p{font-size:11px;letter-spacing:.2em;color:var(--muted)}footer{text-align:center;padding:20px;background:#1c3025;color:#a9b2a5;font-size:9px;letter-spacing:.16em}.music{position:fixed;right:16px;bottom:18px;z-index:10;width:46px;height:46px;border-radius:50%;border:1px solid #b99a57;background:#253a2d;color:#e4c67b;font-size:16px;display:none;box-shadow:0 5px 18px #0002}.music.playing{animation:rotate 4s linear infinite}@keyframes rotate{to{transform:rotate(360deg)}}.reveal{opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}.reveal.seen{opacity:1;transform:none}.top-ornament{font-size:26px;color:var(--gold);margin-bottom:22px}.tiny{font-size:10px;letter-spacing:.17em;color:var(--muted)}@media(min-width:700px){.section{padding:105px 25px}.hero{min-height:100vh}.portrait{height:480px}.story-img{height:360px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+</style>
+<style>
+/* DESIGN-ONLY ENHANCEMENTS: all original sections and content preserved */
+:root{--cream:#fff;--paper:#fff;--olive:#fff;--olive2:#fff;--gold:#b28b46;--gold-light:#d1b273;--ink:#30291f;--muted:#756c60}
+body{background:#fff;color:var(--ink)}
+#intro{background:radial-gradient(circle at 50% 45%,#fff 0%,#fffaf1 65%,#f6ebd8 100%);color:#34291e;overflow:hidden}
+#intro:before{content:'✧';position:absolute;font-size:300px;color:#c6a56a12;animation:spin 45s linear infinite}
+.intro-inner{position:relative;z-index:2}.intro-title{color:#3b3025;text-shadow:0 8px 25px #b28b4630}.intro-kicker,.intro-sub{color:#a47c38}.intro-note{color:#927d5e}
+.env-base{background:#e8d5b0}.env-fold{background:#d4b77e}.env-front{background:#f1e2c4}.wax{background:#a67a3d;color:white}.open-btn{border-color:#b28b46;color:#9a7136;background:#fff9;box-shadow:0 10px 30px #aa854326}.open-btn:hover{background:#b28b46;color:white}
+.hero{background:radial-gradient(circle,#fff 0%,#fffdf8 57%,#f7eddb 100%);color:#30291f;overflow:hidden;isolation:isolate}
+.hero:before{border-color:#c6a05caa;inset:13px}.hero:after{border-color:#e6d2a8;inset:21px}
+.hero-copy{animation:floatIn 1.5s ease both}.hero .eyebrow,.hero .script{color:#a27b3c}.hero-intro{color:#6f6355}.hero-date,.down{color:#9e7738}.names{color:#30291f;text-shadow:0 6px 28px #b48b4124}.amp{animation:goldPulse 3s ease-in-out infinite}
+.hero:before,.hero:after{pointer-events:none}.hero .names span:not(.amp){display:block;animation:floatIn 1.4s ease both}
+.section{background:#fff}.date-section,.rsvp{background:linear-gradient(145deg,#fff,#fff9ef);color:#30291f;border-block:1px solid #eadcc2}.date-section .eyebrow,.date-section .script,.rsvp .eyebrow,.rsvp .script{color:#a27b3c}.date-big{color:#30291f}.date-sub,.time span,.rsvp-copy{color:#736656}.time{background:white;border-color:#d5b87e}.time b{color:#a27b3c}.events{background:#fffaf2}.event-card{background:#fff;border-color:#dbc397;box-shadow:0 18px 42px #8c6b3520;border-radius:12px}.location,.story,.invite-section,.closing{background:#fff}.outline-btn{color:#8f692e}.outline-btn:hover{background:#b28b46;color:#fff}.closing h2{color:#b28b46}footer{background:#faf5ec;color:#8c7b61}.music{background:#fff;color:#a27b3c}
+.petal-layer{position:fixed;inset:0;pointer-events:none;z-index:9;overflow:hidden}.petal{position:absolute;top:-30px;color:#b99050;opacity:.3;font-size:var(--size);left:var(--left);animation:fall var(--duration) linear infinite;animation-delay:var(--delay)}
+.hero .hero-copy:before{content:'✧';position:absolute;left:50%;top:-85px;transform:translateX(-50%);font-size:55px;color:#c2a064;animation:goldPulse 3s infinite}
+@keyframes fall{to{transform:translate3d(85px,110vh,0) rotate(500deg)}}@keyframes floatIn{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:translateY(0)}}@keyframes goldPulse{50%{opacity:.55;filter:drop-shadow(0 0 12px #b28b46)}}@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.petal-layer{display:none}*{animation:none!important;transition:none!important}}
+</style>
+
+<style>
+/* Royal ruby & champagne-gold redesign: original content retained */
+:root{--cream:#fff9f7;--paper:#fffdfb;--olive:#6f152b;--olive2:#8c263b;--gold:#d2a44d;--gold-light:#f3d99c;--ink:#431b29;--muted:#8c6d71;--rose:#b74c65}
+body{background:#fff9f7;color:var(--ink)}
+#intro{background:radial-gradient(circle at 50% 34%,#a43b50 0%,#721a30 55%,#3e0d20 100%);color:#fff6e7}
+.intro-kicker,.intro-sub,.intro-note{color:#f6dca7}.intro-title{color:#fff8ed;text-shadow:0 5px 28px #2d071b80}
+.env-base{background:#f8e6c7}.env-fold{background:#d5ae78}.env-front{background:#f4d9ac}
+.wax{background:#8d1633;border:2px solid #e8c67b;box-shadow:0 0 0 5px #f2d89b44,0 6px 18px #39071770}
+.open-btn{border:1px solid #f1d89e;color:#fff9ee;background:#ffffff10;border-radius:30px;box-shadow:0 0 30px #eec98233}
+.open-btn:hover{background:#e7bf71;color:#59152a;transform:translateY(-3px)}
+.hero{min-height:100svh;background:radial-gradient(ellipse at 50% 38%,#fff9f3 0%,#fff0e9 40%,#f4d7d7 100%);color:#511b2c;overflow:hidden;isolation:isolate}
+.hero:before{inset:13px;border:2px solid #bc8c42;border-radius:180px 180px 18px 18px;box-shadow:inset 0 0 0 7px #fff8ef88}
+.hero:after{inset:24px;border:1px solid #dfb97b;border-radius:165px 165px 12px 12px}
+.hero .hero-copy{max-width:850px;padding:35px 12px;position:relative;z-index:3}
+.hero .hero-copy:before{content:'✦';top:-42px;color:#b78b40;font-size:42px}
+.hero .eyebrow{color:#9d4a52;letter-spacing:.28em;font-weight:500}
+.hero .script{color:#b88641;font-size:clamp(39px,6vw,64px);text-shadow:0 4px 16px #e3b88333}
+.hero .names{font:clamp(58px,10vw,112px)/.9 'Cormorant Garamond',serif;color:#781c38;text-shadow:0 3px 0 #fff9f4,0 9px 26px #8c31402b;letter-spacing:-.045em}
+.hero .names span:not(.amp){animation:royalReveal 1.6s cubic-bezier(.2,.8,.2,1) both}
+.hero .names span:last-child{animation-delay:.35s}
+.hero .amp{font-size:clamp(38px,6vw,58px);color:#c0944b;animation:goldPulse 3s infinite}
+.hero .hero-intro{color:#795461;font-size:14px;max-width:460px}
+.hero .hero-date{display:inline-block;color:#812e43;border-top:1px solid #c9a066;border-bottom:1px solid #c9a066;padding:12px 18px;letter-spacing:.18em}
+.hero .down{display:block;color:#9c4c55;margin-top:24px}
+.hero .divider{color:#bd8d47}
+.royal-arch{position:absolute;inset:40px 38px;border-radius:48% 48% 6px 6px/34% 34% 6px 6px;border:1px solid #d3a76470;pointer-events:none;z-index:1}
+.royal-corner{position:absolute;z-index:2;color:#b58a47;font:clamp(40px,6vw,78px) 'Cormorant Garamond',serif;opacity:.7;animation:cornerShine 4s ease-in-out infinite alternate;pointer-events:none}
+.royal-corner.tl{top:36px;left:46px}.royal-corner.tr{top:36px;right:46px;transform:scaleX(-1)}.royal-corner.bl{bottom:28px;left:46px}.royal-corner.br{bottom:28px;right:46px;transform:scaleX(-1)}
+.royal-halo{position:absolute;width:min(75vw,640px);aspect-ratio:1;border:1px dashed #cb9e6570;border-radius:50%;animation:royalRotate 55s linear infinite;pointer-events:none}
+.royal-halo:after{content:'';position:absolute;inset:26px;border:1px solid #dfba8d55;border-radius:50%}
+.royal-petals{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
+.royal-petal{position:absolute;top:-8%;width:11px;height:17px;border-radius:75% 0 75% 0;background:linear-gradient(145deg,#bb4765,#e7b2a2);opacity:.45;animation:royalFall linear infinite}
+.royal-spark{position:absolute;color:#d2a44d;animation:royalTwinkle 3s ease-in-out infinite alternate;z-index:2}
+.invite-section,.story,.location,.closing{background:#fffaf7}.events{background:#fff1ed}
+.date-section,.rsvp{background:linear-gradient(135deg,#64152e,#8c2944 50%,#5c102a);color:#fff7eb;border-color:#d4aa65}
+.date-section .eyebrow,.date-section .script,.rsvp .eyebrow,.rsvp .script{color:#f0cc83}
+.date-big{color:#fff5e7}.date-sub,.time span,.rsvp-copy{color:#f0d8d3}
+.time{background:#ffffff12;border-color:#e4bc7c80}.time b{color:#f2d391}
+.event-card{background:#fffcf9;border:1px solid #d9aa73;box-shadow:0 18px 50px #79233a1c}
+.eyebrow,.script,.story-caption,.top-ornament{color:#aa5262}
+.venue-name{color:#74283f}.outline-btn{color:#76253e;border-color:#b68b49}.outline-btn:hover{background:#7b1f3a;color:white}
+.rsvp .tiny{color:#f4dbce!important}.closing h2{color:#9e4960}
+footer{background:#5c142c;color:#f2d6c7}
+.music{background:#751e3b;color:#f6d68d;border-color:#e7c47c}
+@keyframes royalRotate{to{transform:rotate(360deg)}}
+@keyframes royalFall{to{transform:translate(90px,115vh) rotate(620deg)}}
+@keyframes royalTwinkle{from{opacity:.15;transform:scale(.6)}to{opacity:1;transform:scale(1.4)}}
+@keyframes royalReveal{from{opacity:0;transform:translateY(38px) scale(.94);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes cornerShine{to{opacity:1;filter:drop-shadow(0 0 8px #d4a65d)}}
+@media(max-width:600px){.hero:before{border-radius:110px 110px 12px 12px}.hero:after{border-radius:98px 98px 10px 10px}.royal-arch{inset:33px 29px}.royal-corner.tl,.royal-corner.bl{left:30px}.royal-corner.tr,.royal-corner.br{right:30px}.hero .hero-copy{padding:45px 10px}.hero .names{font-size:clamp(50px,13vw,72px)}}
+@media(prefers-reduced-motion:reduce){.royal-petal,.royal-spark,.royal-halo,.royal-corner{animation:none!important}}
+</style>
+
+<style>
+/* COVER ONLY — royal cinematic ruby velvet, rose gold, champagne */
+.hero#home{
+  min-height:100svh;
+  padding:110px 28px 80px;
+  background:
+    radial-gradient(ellipse at 50% 48%,#a84054 0%,#81243c 38%,#4b0d25 78%,#300719 100%);
+  color:#fff3df;
+  isolation:isolate;
+  box-shadow:inset 0 0 130px #220510b0;
+}
+.hero#home:before{
+  inset:24px;border:2px solid #e8c77c;
+  border-radius:220px 220px 14px 14px;
+  box-shadow:0 0 0 8px #9f6d3525,inset 0 0 0 8px #e9c98530,0 0 55px #e8ba5a20;
+}
+.hero#home:after{
+  inset:36px;border:1px solid #e8c77c9e;
+  border-radius:210px 210px 10px 10px;
+}
+.hero#home .royal-arch{
+  inset:48px 48px 36px;
+  border:1px solid #f4d99b7d;
+  border-radius:200px 200px 10px 10px;
+}
+.hero#home .royal-halo{width:min(72vw,650px);border-color:#f2ce8345;opacity:.45}
+.hero#home .hero-copy{
+  z-index:8;max-width:760px;
+  padding:60px 18px 35px;
+  filter:drop-shadow(0 12px 24px #29051430);
+}
+.hero#home .hero-copy:before{display:none}
+.hero#home .eyebrow{
+  color:#f7dc9f;font-size:11px;letter-spacing:.34em;
+  text-transform:uppercase;text-shadow:0 2px 12px #26020c;
+}
+.hero#home .script{
+  color:#f8d49c;font-size:clamp(40px,6vw,66px);
+  text-shadow:0 3px 18px #eebd6b70;
+  margin-top:22px;
+}
+.hero#home .names{
+  font:500 clamp(68px,11vw,126px)/.86 'Cormorant Garamond',serif;
+  color:#fff5e9;
+  letter-spacing:-.04em;
+  text-shadow:0 3px 0 #bd7e50,0 8px 25px #26020dc4,0 0 50px #f3c88350;
+  margin:30px 0;
+}
+.hero#home .amp{
+  color:#f1c474;font-size:clamp(48px,7vw,75px);
+  margin:12px auto;text-shadow:0 0 30px #e5af55;
+}
+.hero#home .hero-intro{color:#f5e4db;font-size:14px;line-height:2;max-width:490px}
+.hero#home .hero-date{
+  color:#ffecbe;background:#4c0d2750;
+  border:1px solid #e7c07a;
+  border-radius:40px;
+  padding:14px 25px;
+  box-shadow:0 0 25px #e8b86420,inset 0 0 20px #e9b76616;
+  margin-top:28px;
+}
+.hero#home .down{color:#f2d59b;letter-spacing:.24em}
+.hero#home .divider{color:#f0c678;text-shadow:0 0 25px #f8cc80}
+.hero#home .royal-corner{color:#f2cc85;opacity:.85;font-size:clamp(45px,7vw,100px)}
+.hero#home .royal-spark{color:#ffe5a4}
+.hero#home .royal-petal{
+  background:linear-gradient(145deg,#ffafbc,#e86c84);
+  box-shadow:0 0 8px #ffc3ba50;
+}
+.hero-vignette{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 28%,#23030f77 100%)}
+.curtain{
+  position:absolute;top:-6%;bottom:-6%;width:23%;
+  background:repeating-linear-gradient(95deg,#36091b,#761a36 18%,#4d0b23 35%,#982744 48%,#3b071b 65%);
+  z-index:1;opacity:.68;filter:drop-shadow(0 0 25px #1a020c);
+  animation:curtainSway 7s ease-in-out infinite alternate;
+  pointer-events:none;
+}
+.curtain-left{left:-16%;border-radius:0 0 75% 0}
+.curtain-right{right:-16%;border-radius:0 0 0 75%;animation-delay:-3s}
+.golden-canopy{
+  position:absolute;top:52px;left:50%;transform:translateX(-50%);
+  display:flex;align-items:center;gap:18px;color:#f8dc9b;z-index:7;
+  font-size:24px;letter-spacing:5px;
+  text-shadow:0 0 18px #ffdc8d;
+  animation:canopyFloat 4s ease-in-out infinite;
+}
+.golden-canopy:before,.golden-canopy:after{content:"";height:1px;width:70px;background:linear-gradient(90deg,transparent,#f8d99b)}
+.golden-canopy:after{transform:scaleX(-1)}
+.cover-seal{
+  position:absolute;z-index:8;top:97px;left:50%;transform:translateX(-50%);
+  width:78px;height:78px;border-radius:50%;
+  border:1px solid #f2d390;
+  display:grid;place-items:center;
+  color:#ffe6b1;background:radial-gradient(circle,#a34b53,#67152d);
+  box-shadow:0 0 0 6px #e3b76420,0 0 32px #f1cb8255;
+  font:25px 'Cormorant Garamond',serif;
+  animation:sealPulse 4s ease-in-out infinite;
+}
+.cover-seal i{font-size:16px}
+.floral-cluster{
+  position:absolute;bottom:5%;z-index:4;color:#f0b9a3;
+  font-size:clamp(40px,7vw,95px);
+  opacity:.65;text-shadow:0 0 18px #f6c19c60;
+  display:flex;flex-direction:column;
+  pointer-events:none;
+  animation:floralDrift 6s ease-in-out infinite alternate;
+}
+.floral-left{left:6%;transform:rotate(-18deg)}
+.floral-right{right:6%;transform:rotate(18deg);animation-delay:-2s}
+.floral-cluster span:nth-child(2){color:#eac779;font-size:.8em;margin-left:50px}
+.floral-cluster span:nth-child(3){color:#e67b8c;font-size:.65em}
+.jewel{position:absolute;top:50%;color:#f9d78c;font-size:38px;z-index:5;text-shadow:0 0 20px #f2c975;animation:royalTwinkle 2.8s ease-in-out infinite alternate}
+.jewel-left{left:9%}.jewel-right{right:9%;animation-delay:1.2s}
+@keyframes curtainSway{to{transform:translateX(3%) skewX(2deg)}}
+@keyframes canopyFloat{50%{transform:translate(-50%,-7px)}}
+@keyframes sealPulse{50%{box-shadow:0 0 0 9px #e3b76435,0 0 45px #f1cb8288}}
+@keyframes floralDrift{to{filter:brightness(1.25);opacity:.9}}
+@media(max-width:600px){
+ .hero#home{padding:180px 28px 65px}
+ .hero#home:before{inset:12px;border-radius:125px 125px 12px 12px}
+ .hero#home:after{inset:21px;border-radius:115px 115px 9px 9px}
+ .hero#home .royal-arch{inset:30px 29px;border-radius:105px 105px 8px 8px}
+ .hero#home .hero-copy{padding:25px 6px}
+ .hero#home .names{font-size:clamp(53px,13vw,77px)}
+ .hero#home .eyebrow{font-size:9px;letter-spacing:.17em}
+ .hero#home .script{font-size:42px}
+ .golden-canopy{top:43px;gap:8px;font-size:16px}
+ .golden-canopy:before,.golden-canopy:after{width:25px}
+ .cover-seal{top:82px;width:65px;height:65px}
+ .floral-cluster{font-size:40px;bottom:4%}
+ .jewel{font-size:20px}
+ .hero#home .hero-date{font-size:10px;padding:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ .curtain,.golden-canopy,.cover-seal,.floral-cluster,.jewel{animation:none!important}
+}
+</style>
+
+<style>
+/* Front cover typography and alignment refinement only */
+.hero#home{display:flex;align-items:center;justify-content:center;text-align:center;padding:205px 45px 95px}
+.hero#home .hero-copy{width:min(100%,780px);margin:0 auto;padding:0 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;text-align:center}
+.hero#home .eyebrow{max-width:620px;margin:0 auto 14px;font-size:clamp(10px,1.1vw,13px);line-height:1.8;letter-spacing:.23em;text-align:center}
+.hero#home .script{margin:0 auto 18px;font-size:clamp(40px,5vw,60px);line-height:1.25;text-align:center}
+.hero#home .names{width:100%;margin:0 auto 18px;font-size:clamp(54px,8vw,104px);line-height:1.03;letter-spacing:-.025em;text-align:center;overflow-wrap:break-word}
+.hero#home .names span:not(.amp){display:block;margin:0 auto;max-width:100%;line-height:1.06}
+.hero#home .amp{display:block;margin:7px auto 9px;font-size:clamp(40px,5vw,62px);line-height:1.1}
+.hero#home .divider{margin:8px auto 14px;text-align:center}
+.hero#home .hero-intro{max-width:480px;margin:0 auto 17px;line-height:1.8;text-align:center}
+.hero#home .hero-date{margin:0 auto 10px;max-width:100%;text-align:center;line-height:1.5}
+.hero#home .down{margin:14px auto 0;text-align:center}
+@media(max-width:600px){
+.hero#home{padding:172px 37px 80px;min-height:100svh}
+.hero#home .hero-copy{padding:0 4px}
+.hero#home .eyebrow{font-size:9px;letter-spacing:.12em;margin-bottom:12px}
+.hero#home .script{font-size:clamp(34px,9vw,45px);margin-bottom:13px}
+.hero#home .names{font-size:clamp(43px,10.8vw,64px);letter-spacing:-.035em;margin-bottom:13px}
+.hero#home .amp{font-size:43px;margin:5px auto}
+.hero#home .hero-intro{font-size:12px;line-height:1.65;margin-bottom:13px}
+.hero#home .hero-date{font-size:9px;letter-spacing:.1em;padding:10px 13px}
+.hero#home .down{font-size:9px;letter-spacing:.12em}
+}
+@media(max-width:380px){.hero#home{padding:162px 33px 70px}.hero#home .names{font-size:40px}.hero#home .script{font-size:34px}}
+</style>
+</head>
+<body>
+<div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+<!-- INTRO ENVELOPE -->
+<div id="intro"><div class="intro-inner" id="introInner">
+  <div class="intro-kicker">A little note, a lifetime of love</div>
+  <div class="intro-title">You're Invited</div><div class="intro-sub">to celebrate love</div>
+  <div class="envelope" id="envelope"><div class="env-base"></div><div class="env-fold"></div><div class="env-front"></div><div class="wax">♥</div></div>
+  <button class="open-btn" onclick="openInvitation()">Open the invitation&nbsp; ✦</button>
+  <div class="intro-note">WITH LOVE & BLESSINGS</div>
+</div></div>
+
+<main id="main">
+<section class="hero section" id="home">
+<div class="curtain curtain-left" aria-hidden="true"></div><div class="curtain curtain-right" aria-hidden="true"></div>
+<div class="hero-vignette" aria-hidden="true"></div>
+<div class="golden-canopy" aria-hidden="true"><span>✦</span><span>❖</span><span>✦</span></div>
+<div class="jewel jewel-left" aria-hidden="true">✧</div><div class="jewel jewel-right" aria-hidden="true">✧</div>
+<div class="floral-cluster floral-left" aria-hidden="true"><span>❀</span><span>✿</span><span>❁</span></div>
+<div class="floral-cluster floral-right" aria-hidden="true"><span>❀</span><span>✿</span><span>❁</span></div>
+<div class="cover-seal" aria-hidden="true">A <i>&amp;</i> H</div>
+
+<div class="royal-arch" aria-hidden="true"></div><div class="royal-halo" aria-hidden="true"></div>
+<span class="royal-corner tl" aria-hidden="true">❦</span><span class="royal-corner tr" aria-hidden="true">❦</span>
+<span class="royal-corner bl" aria-hidden="true">❦</span><span class="royal-corner br" aria-hidden="true">❦</span>
+<div class="royal-petals" id="royalPetals" aria-hidden="true"></div>
+<span class="royal-spark" style="top:23%;left:16%">✧</span>
+<span class="royal-spark" style="top:34%;right:15%;animation-delay:1s">✦</span>
+<span class="royal-spark" style="bottom:23%;left:19%;animation-delay:2s">✧</span>
+<div class="hero-copy wrap reveal">
+  <div class="eyebrow">Together with their families</div><div class="script">Joyfully invite you</div>
+  <div class="names"><span id="groom">Ayaan</span><span class="amp">and</span><span id="bride">Zara</span></div>
+  <div class="divider">✦</div><p class="hero-intro">With hearts full of love and gratitude, we invite you to share in the joy of our special day.</p>
+  <div class="hero-date" id="heroDate">MONDAY · 21 DECEMBER 2026</div><a href="#invitation" class="down">SCROLL TO DISCOVER ↓</a>
+</div></section>
+<section class="section invite-section" id="invitation"><div class="wrap reveal">
+  <div class="top-ornament">❧</div><div class="eyebrow">A celebration of two hearts</div><h2 class="script">Our Wedding Day</h2>
+  <p class="invite-text">In the name of Allah, the Most Gracious, the Most Merciful. With the blessings of our loved ones, we begin a beautiful new chapter and would be honoured by your presence.</p>
+  <div class="portrait" aria-label="Replace this sample photograph with your couple photo"></div><div class="tiny">A DAY TO REMEMBER · A LOVE TO CELEBRATE</div>
+</div></section>
+<section class="section date-section"><div class="wrap reveal"><div class="eyebrow">Save the date</div><div class="script">Counting down to forever</div><div class="date-big" id="dateText">21 · 12 · 2026</div><div class="date-sub" id="dateSub">Monday · December · 2026</div>
+  <div class="countdown"><div class="time"><b id="days">00</b><span>DAYS</span></div><div class="time"><b id="hours">00</b><span>HOURS</span></div><div class="time"><b id="minutes">00</b><span>MIN</span></div><div class="time"><b id="seconds">00</b><span>SEC</span></div></div>
+</div></section>
+<section class="section story"><div class="wrap reveal"><div class="eyebrow">Two souls, one story</div><div class="script">The beginning of forever</div><div class="story-grid"><div><div class="story-img one"></div><div class="story-caption">The Groom</div><div class="tiny" id="groomCaption">Ayaan</div></div><div><div class="story-img two"></div><div class="story-caption">The Bride</div><div class="tiny" id="brideCaption">Zara</div></div></div><p class="invite-text">A new journey, a shared dream, and a lifetime of memories waiting to be made.</p></div></section>
+<section class="section events"><div class="wrap reveal"><div class="eyebrow">The celebration</div><div class="script">Join us for our special moments</div>
+  <div class="event-card"><div class="event-icon">✧</div><div class="event-name">Nikah Ceremony</div><div class="event-detail" id="nikahDetail">Monday, 21 December 2026<br>11:00 AM onwards<br>Royal Palace, Gunjimutt</div></div>
+  <div class="event-card"><div class="event-icon">✧</div><div class="event-name">Reception</div><div class="event-detail" id="receptionDetail">Monday, 21 December 2026<br>Time to be announced<br>Royal Palace, Gunjimutt</div></div>
+</div></section>
+<section class="section location"><div class="wrap reveal"><div class="eyebrow">Find your way</div><div class="script">We can't wait to see you</div><div class="venue-name" id="venue">Royal Palace, Gunjimutt</div><p class="venue-detail" id="address">Gunjimutt</p><a class="outline-btn" id="mapBtn" href="https://maps.google.com" target="_blank" rel="noopener">Open in Google Maps ↗</a></div></section>
+<section class="section rsvp"><div class="wrap reveal"><div class="eyebrow">Kindly respond</div><div class="script">Your presence means the world</div><p class="rsvp-copy">Please let us know if you'll be joining us. We can't wait to celebrate this special day with you.</p><a class="rsvp-btn" id="rsvpBtn" href="#">Confirm on WhatsApp ↗</a><div class="divider">✦</div><div class="tiny" style="color:#c4c8b8">WITH LOVE, THE FAMILIES</div></div></section>
+<section class="closing section"><div class="wrap reveal"><div class="script">With love & gratitude</div><h2>See you there!</h2><p>YOUR BLESSINGS ARE OUR GREATEST GIFT</p><div class="top-ornament" style="margin-top:30px">❧</div></div></section>
+<footer>MADE WITH LOVE · OUR SPECIAL DAY</footer>
+</main>
+<button class="music" id="musicBtn" title="Toggle music" onclick="toggleMusic()">♫</button><audio id="bgMusic" loop></audio>
+<script>
+/* ================= EASY CUSTOMIZATION =================
+Edit the details below for each customer. You may also replace sample photo URLs in the CSS.
+Music: set MUSIC_URL to the path to an MP3 you have permission to use.
+===================================================== */
+const INVITE = {
+  groom: "HAKIM", bride: "AYESHA NAZBA",
+  eventDate: "2026-12-21T11:00:00", // local date/time
+  heroDate: "MONDAY · 21 DECEMBER 2026",
+  dateDisplay: "21 · 12 · 2026", dateSubtitle: "Monday · December · 2026",
+  venue: "Royal Palace, Ganjimutt", address: "Ganjimutt",
+  mapUrl: "https://maps.google.com/?q=Royal+Palace+Ganjimutt",
+  nikah: "Monday, 21 December 2026\\n11:00 AM onwards\\nRoyal Palace, Ganjimutt",
+  reception: "Monday, 21 December 2026\\n11:30 AM onwards\\nRoyal Palace, Ganjimutt",
+  whatsapp: "", // country code + number, no plus sign
+  rsvpMessage: "Assalamu Alaikum! I am responding to your wedding invitation.",
+  musicUrl: "https://open.spotify.com/embed/track/053O6v2IBSAcnla3LELErp" // add your MP3 file URL here, optional
+};
+function setText(id,value){const el=document.getElementById(id);if(el)el.innerText=value}
+setText('groom',INVITE.groom);setText('bride',INVITE.bride);setText('groomCaption',INVITE.groom);setText('brideCaption',INVITE.bride);setText('heroDate',INVITE.heroDate);setText('dateText',INVITE.dateDisplay);setText('dateSub',INVITE.dateSubtitle);setText('venue',INVITE.venue);setText('address',INVITE.address);setText('nikahDetail',INVITE.nikah.replace(/\\n/g,'\n'));setText('receptionDetail',INVITE.reception.replace(/\\n/g,'\n'));document.getElementById('mapBtn').href=INVITE.mapUrl;if(INVITE.whatsapp){document.getElementById('rsvpBtn').href=`https://wa.me/${INVITE.whatsapp}?text=${encodeURIComponent(INVITE.rsvpMessage)}`;}else{const r=document.getElementById('rsvpBtn');r.removeAttribute('href');r.textContent='RSVP contact to be added';r.style.cursor='default';}
+const introInner=document.getElementById('introInner');
+function openInvitation(){introInner.classList.add('open');setTimeout(()=>{document.getElementById('intro').classList.add('out');document.getElementById('main').classList.add('visible');document.getElementById('musicBtn').style.display='grid';document.getElementById('musicBtn').style.placeItems='center';},550)}
+const target=new Date(INVITE.eventDate).getTime();function countdown(){let d=target-Date.now();if(d<0)d=0;setText('days',Math.floor(d/86400000));setText('hours',String(Math.floor(d/3600000)%24).padStart(2,'0'));setText('minutes',String(Math.floor(d/60000)%60).padStart(2,'0'));setText('seconds',String(Math.floor(d/1000)%60).padStart(2,'0'))}countdown();setInterval(countdown,1000);
+const music=document.getElementById('bgMusic');const musicBtn=document.getElementById('musicBtn');if(INVITE.musicUrl)music.src=INVITE.musicUrl;function toggleMusic(){if(!INVITE.musicUrl){alert('Add your licensed MP3 URL in the INVITE settings first.');return}if(music.paused){music.play().then(()=>musicBtn.classList.add('playing')).catch(()=>{});}else{music.pause();musicBtn.classList.remove('playing')}}
+// Scroll-in reveal, accessible fallback if IntersectionObserver isn't supported
+const revealEls=document.querySelectorAll('.reveal');if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{threshold:.12});revealEls.forEach(el=>io.observe(el))}else revealEls.forEach(el=>el.classList.add('seen'));
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const layer=document.getElementById('petalLayer');for(let i=0;i<24;i++){const petal=document.createElement('span');petal.className='petal';petal.textContent=i%3===0?'✦':'❧';petal.style.setProperty('--left',Math.random()*100+'%');petal.style.setProperty('--size',(10+Math.random()*13)+'px');petal.style.setProperty('--duration',(13+Math.random()*14)+'s');petal.style.setProperty('--delay',(-Math.random()*25)+'s');layer.appendChild(petal)}}
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const layer=document.getElementById('royalPetals');
+ for(let i=0;i<26;i++){const p=document.createElement('span');p.className='royal-petal';p.style.left=(Math.random()*100)+'%';p.style.animationDuration=(11+Math.random()*15)+'s';p.style.animationDelay=(-Math.random()*22)+'s';layer.appendChild(p);}
+}
+</script>
+</body></html>
